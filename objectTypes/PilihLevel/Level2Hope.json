@@ -1,0 +1,56 @@
+{
+	"name": "Level2Hope",
+	"plugin-id": "Sprite",
+	"sid": 614371959325085,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 194,
+						"height": 182,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9794092,
+						"collisionPoly": {
+							"points": [
+								0.38341968911917096,
+								0.027472527472527472,
+								0.9689119170984456,
+								0.07142857142857142,
+								0.9430051813471503,
+								0.967032967032967,
+								0.8704663212435233,
+								0.967032967032967,
+								0.04145077720207254,
+								0.9395604395604396,
+								0.05699481865284974,
+								0.038461538461538464
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 303476444439319,
+				"name": "Hope",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

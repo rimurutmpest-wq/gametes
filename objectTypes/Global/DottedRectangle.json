@@ -1,0 +1,54 @@
+{
+	"name": "DottedRectangle",
+	"plugin-id": "Sprite",
+	"sid": 245345867262676,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1383,
+						"height": 622,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 583730,
+						"collisionPoly": {
+							"points": [
+								0.9949385394070861,
+								0.014469453376205787,
+								0.9934924078091106,
+								0.9887459807073955,
+								0.279826464208243,
+								1,
+								0.005061460592913955,
+								0.9871382636655949,
+								0.005061460592913955,
+								0.012861736334405145
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 326294487538034,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

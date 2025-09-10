@@ -1,0 +1,60 @@
+{
+	"name": "Barrier2",
+	"plugin-id": "Sprite",
+	"sid": 816174623062972,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "solid",
+			"name": "Solid",
+			"sid": 370657076757325
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 14,
+						"height": 621,
+						"originX": 0.4642857142857143,
+						"originY": 0.499194847020934,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 4272388,
+						"collisionPoly": {
+							"points": [
+								0.07142857142857142,
+								0.001610305958132045,
+								0.8571428571428571,
+								0.001610305958132045,
+								0.8571428571428571,
+								0.9967793880837359,
+								0.35714285714285715,
+								0.998389694041868,
+								0.07142857142857142,
+								0.9967793880837359
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 615961176754435,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

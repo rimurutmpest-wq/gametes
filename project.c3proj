@@ -1,0 +1,460 @@
+{
+	"projectFormatVersion": 1,
+	"savedWithRelease": 44902,
+	"name": "After-meow",
+	"runtime": "c3",
+	"useWorker": "auto",
+	"bundleAddons": false,
+	"usedAddons": [
+		{
+			"type": "plugin",
+			"id": "Audio",
+			"name": "Audio",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Keyboard",
+			"name": "Keyboard",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Mouse",
+			"name": "Mouse",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Sprite",
+			"name": "Sprite",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Text",
+			"name": "Text",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "TiledBg",
+			"name": "Tiled Background",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Tilemap",
+			"name": "Tilemap",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Fade",
+			"name": "Fade",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Physics",
+			"name": "Physics",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Platform",
+			"name": "Platform",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "bound",
+			"name": "Bound to layout",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "scrollto",
+			"name": "Scroll To",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "solid",
+			"name": "Solid",
+			"author": "Scirra",
+			"bundled": false
+		}
+	],
+	"uniqueId": "f0pioxq0fmt",
+	"objectTypes": {
+		"items": [
+			"Keyboard",
+			"Mouse",
+			"ClickTo",
+			"Sprite2",
+			"Text",
+			"Detector",
+			"Iya",
+			"Mungkin",
+			"Sprite",
+			"Text2",
+			"JendelaTeleIn",
+			"Text3",
+			"Audio",
+			"JendelaTeleOut",
+			"Debugtext",
+			"levelcomplete"
+		],
+		"subfolders": [
+			{
+				"items": [
+					"Background",
+					"DottedRectangle",
+					"Rectangle",
+					"Back",
+					"Cloud",
+					"Lamp",
+					"Liora",
+					"Tes",
+					"Liora2",
+					"LioraDisabled",
+					"LioraDisabled2",
+					"BgEnding"
+				],
+				"subfolders": [],
+				"name": "Global"
+			},
+			{
+				"items": [
+					"Box",
+					"Ori",
+					"OriDialogue",
+					"TilemapLevel1",
+					"Control",
+					"Barrier",
+					"PButton",
+					"PressThe",
+					"Harapan",
+					"Tidakada",
+					"Next1",
+					"TiledBackground",
+					"SButton"
+				],
+				"subfolders": [],
+				"name": "Level1"
+			},
+			{
+				"items": [
+					"AfterMeowTitle",
+					"Credits",
+					"Start"
+				],
+				"subfolders": [],
+				"name": "Menu"
+			},
+			{
+				"items": [
+					"Level1",
+					"Level2",
+					"Level3",
+					"PilihLevel",
+					"EndingHampa",
+					"EndingWarna",
+					"EndingAktualisasi",
+					"EndingHarapan",
+					"Level1Hope",
+					"Level2Hope",
+					"Level3Hope",
+					"Level2Locked",
+					"Level3Locked"
+				],
+				"subfolders": [],
+				"name": "PilihLevel"
+			},
+			{
+				"items": [
+					"Person"
+				],
+				"subfolders": [],
+				"name": "Credits"
+			},
+			{
+				"items": [
+					"TilemapLevel2",
+					"TilemapCLevel2",
+					"Start2",
+					"Barrier2",
+					"Jendela",
+					"JendelaRetak",
+					"Jendela2",
+					"Jendela3",
+					"Jendela4",
+					"JendelaRetak2",
+					"JendelaRetak3",
+					"JendelaRetak4",
+					"Apaarti",
+					"Next2",
+					"TiledBackground2"
+				],
+				"subfolders": [],
+				"name": "Level2"
+			},
+			{
+				"items": [
+					"TilemapLevel3",
+					"TilemapCLevel3",
+					"TiledBackground3",
+					"PButton2",
+					"SButton2",
+					"Barrier3",
+					"Iya1",
+					"Tidak",
+					"Next3",
+					"DialogOri3"
+				],
+				"subfolders": [],
+				"name": "Level3"
+			},
+			{
+				"items": [
+					"GroundEnding1"
+				],
+				"subfolders": [],
+				"name": "Ending1(Hampa)"
+			},
+			{
+				"items": [
+					"GroundEnding2"
+				],
+				"subfolders": [],
+				"name": "Ending2(Warna)"
+			},
+			{
+				"items": [],
+				"subfolders": [],
+				"name": "Ending3(Harapan)"
+			},
+			{
+				"items": [],
+				"subfolders": [],
+				"name": "Ending4(Aktualisasi)"
+			}
+		]
+	},
+	"functionsName": "Functions",
+	"autosaveData": null,
+	"containers": [],
+	"families": {
+		"items": [],
+		"subfolders": []
+	},
+	"layouts": {
+		"items": [
+			"Menu",
+			"Credits",
+			"PilihLevel",
+			"Level1",
+			"Level2",
+			"Level3",
+			"Ending1(Hampa)",
+			"Ending2(Warna)",
+			"Ending3(Harapan)",
+			"Ending4(Aktualisasi)"
+		],
+		"subfolders": []
+	},
+	"eventSheets": {
+		"items": [
+			"GameLogic",
+			"Level1",
+			"Level2",
+			"Level3",
+			"PilihLevel",
+			"Credits",
+			"UI logic"
+		],
+		"subfolders": []
+	},
+	"rootFileFolders": {
+		"script": {
+			"items": [],
+			"subfolders": []
+		},
+		"sound": {
+			"items": [],
+			"subfolders": []
+		},
+		"music": {
+			"items": [
+				{
+					"name": "ForgottenFriend_KLICKAUD.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 951303784444368,
+					"file-info": {
+						"purpose": "none"
+					}
+				}
+			],
+			"subfolders": []
+		},
+		"video": {
+			"items": [],
+			"subfolders": []
+		},
+		"font": {
+			"items": [],
+			"subfolders": []
+		},
+		"icon": {
+			"items": [
+				{
+					"name": "icon-16.png",
+					"type": "image/png",
+					"sid": 181619098223988,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-32.png",
+					"type": "image/png",
+					"sid": 553905702127348,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-64.png",
+					"type": "image/png",
+					"sid": 205299590776541,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-128.png",
+					"type": "image/png",
+					"sid": 405842766901729,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-256.png",
+					"type": "image/png",
+					"sid": 375105402125576,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-512.png",
+					"type": "image/png",
+					"sid": 191685194845443,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "loading-logo.png",
+					"type": "image/png",
+					"sid": 244979383079802,
+					"icon-info": {
+						"purpose": "loading-logo"
+					}
+				}
+			],
+			"subfolders": []
+		},
+		"general": {
+			"items": [],
+			"subfolders": []
+		}
+	},
+	"timelines": {
+		"items": [
+			"Timeline 1"
+		],
+		"subfolders": [
+			{
+				"items": [],
+				"subfolders": []
+			}
+		]
+	},
+	"flowcharts": {
+		"items": [
+			"Flowchart 1"
+		],
+		"subfolders": []
+	},
+	"properties": {
+		"description": "",
+		"version": "1.0.0.0",
+		"autoIncrementVersion": false,
+		"author": "",
+		"authorEmail": "",
+		"authorWebsite": "",
+		"appId": "",
+		"pixelRounding": false,
+		"zAxisScale": "normalized",
+		"fov": 0.7853981633974483,
+		"useLoaderLayout": false,
+		"fullscreenMode": "letterbox-scale",
+		"fullscreenQuality": "high",
+		"viewportFit": "auto",
+		"backgroundColor": [
+			0,
+			0,
+			0,
+			0
+		],
+		"splashColor": [
+			1,
+			1,
+			1,
+			0
+		],
+		"useThemeColor": false,
+		"themeColor": [
+			1,
+			1,
+			1,
+			0
+		],
+		"orientations": "landscape",
+		"webgpu": "auto",
+		"gpuPreference": "high-performance",
+		"scriptsType": "module",
+		"framerateMode": "vsync",
+		"sampling": "nearest",
+		"downscaling": "medium",
+		"renderingMode": "auto",
+		"anisotropicFiltering": "auto",
+		"zNear": 1,
+		"zFar": 10000,
+		"maxSpriteSheetSize": 2048,
+		"loaderStyle": "splash",
+		"preloadSounds": true,
+		"cordovaiOSScheme": "app",
+		"cordovaAndroidScheme": "https",
+		"exportFileStructure": "folders",
+		"uidAllocationMode": "increment"
+	},
+	"viewportWidth": 960,
+	"viewportHeight": 540,
+	"firstLayout": "Menu"
+}

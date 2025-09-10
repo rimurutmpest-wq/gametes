@@ -1,0 +1,56 @@
+{
+	"name": "Mungkin",
+	"plugin-id": "Sprite",
+	"sid": 632427628026546,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 436,
+						"height": 141,
+						"originX": 0.49435659101883145,
+						"originY": 0.49268145465519836,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 3946952,
+						"collisionPoly": {
+							"points": [
+								0.78914171897634,
+								0,
+								0.9901315789473684,
+								0,
+								1,
+								1,
+								0.38716199903428294,
+								1,
+								0,
+								0.9981892258940698,
+								0,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 579155319239261,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

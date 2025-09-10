@@ -1,0 +1,54 @@
+{
+	"name": "Back",
+	"plugin-id": "Sprite",
+	"sid": 638895783484486,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 532,
+						"height": 532,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 5428838,
+						"collisionPoly": {
+							"points": [
+								0.40977443609022557,
+								0.007518796992481203,
+								0.9868421052631579,
+								0.015037593984962405,
+								0.9849624060150376,
+								0.9868421052631579,
+								0.015037593984962405,
+								0.9830827067669173,
+								0.020676691729323307,
+								0.013157894736842105
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 405565785831137,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

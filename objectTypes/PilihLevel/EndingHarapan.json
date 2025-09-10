@@ -1,0 +1,54 @@
+{
+	"name": "EndingHarapan",
+	"plugin-id": "Sprite",
+	"sid": 550914869093807,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 532,
+						"height": 532,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 5262919,
+						"collisionPoly": {
+							"points": [
+								0.9793233082706767,
+								0.013157894736842105,
+								0.9849624060150376,
+								0.9830827067669173,
+								0.015037593984962405,
+								0.9868421052631579,
+								0.013157894736842146,
+								0.015037593984962405,
+								0.5902255639097744,
+								0.007518796992481203
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 950738994138034,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -1,0 +1,60 @@
+{
+	"name": "Person",
+	"plugin-id": "Sprite",
+	"sid": 606634335877425,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1026,
+						"height": 651,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 2660193,
+						"collisionPoly": {
+							"points": [
+								0.47368421052631576,
+								0,
+								0.5360623781676414,
+								0,
+								0.6461988304093568,
+								0.047619047619047616,
+								0.6812865497076024,
+								0.08602150537634409,
+								0.7436647173489279,
+								0.1889400921658986,
+								0.9941520467836257,
+								0.9431643625192012,
+								0,
+								0.9815668202764977,
+								0.2933723196881092,
+								0.1935483870967742
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 778261044070823,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

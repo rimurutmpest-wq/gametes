@@ -1,0 +1,35 @@
+{
+	"name": "TilemapLevel3",
+	"plugin-id": "Tilemap",
+	"sid": 287661217886218,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "solid",
+			"name": "Solid",
+			"sid": 796966417009732
+		},
+		{
+			"behaviorId": "Physics",
+			"name": "Physics",
+			"sid": 314852291887174
+		}
+	],
+	"effectTypes": [],
+	"image": {
+		"width": 130,
+		"height": 130,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"fileType": "image/png",
+		"imageSpriteId": 4839893,
+		"useCollisionPoly": true,
+		"tag": ""
+	},
+	"tile-collision-polys": {}
+}

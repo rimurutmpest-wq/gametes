@@ -1,0 +1,56 @@
+{
+	"name": "Iya1",
+	"plugin-id": "Sprite",
+	"sid": 572494199896032,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 99,
+						"height": 57,
+						"originX": 0.4898989898989899,
+						"originY": 0.5087719298245614,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9794241,
+						"collisionPoly": {
+							"points": [
+								0.16161616161616163,
+								0.03508771929824561,
+								0.8686868686868687,
+								0.03508771929824561,
+								0.9797979797979798,
+								0.05263157894736842,
+								0.9696969696969697,
+								0.9824561403508771,
+								0.010101010101010102,
+								0.9649122807017544,
+								0.010101010101010102,
+								0.05263157894736842
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 100039507983002,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -1,0 +1,29 @@
+{
+	"name": "BgEnding",
+	"plugin-id": "TiledBg",
+	"sid": 736353231249370,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Fade",
+			"name": "Fade",
+			"sid": 386652530899849
+		}
+	],
+	"effectTypes": [],
+	"image": {
+		"width": 133,
+		"height": 133,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"fileType": "image/png",
+		"imageSpriteId": 164236,
+		"useCollisionPoly": true,
+		"tag": ""
+	}
+}

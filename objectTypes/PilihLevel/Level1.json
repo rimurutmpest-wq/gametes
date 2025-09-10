@@ -1,0 +1,66 @@
+{
+	"name": "Level1",
+	"plugin-id": "Sprite",
+	"sid": 719569927525607,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 138,
+						"height": 139,
+						"originX": 0.4927536231884058,
+						"originY": 0.5035971223021583,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 6677746,
+						"collisionPoly": {
+							"points": [
+								0.46154436009508465,
+								0.15457845204199178,
+								0.5665209723180739,
+								0.15457845204199178,
+								0.6261022927689593,
+								0.16262035688669607,
+								0.7367533164634615,
+								0.20765502401704017,
+								0.7849858139713212,
+								0.25912321502314767,
+								0.906985660608849,
+								0.7303788389228193,
+								0.8020090483858601,
+								0.7319872198917603,
+								0.1466145234261176,
+								0.7271620769849377,
+								0.03596349973161567,
+								0.6596100762894216,
+								0.1466145234261176,
+								0.23821426242691648,
+								0.3877770109654168,
+								0.15940359494881437
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 222651134949888,
+				"name": "Unlocked",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

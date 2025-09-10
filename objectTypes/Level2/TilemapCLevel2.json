@@ -1,0 +1,40 @@
+{
+	"name": "TilemapCLevel2",
+	"plugin-id": "Tilemap",
+	"sid": 406134358650177,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "solid",
+			"name": "Solid",
+			"sid": 416568864017339
+		},
+		{
+			"behaviorId": "Physics",
+			"name": "Physics",
+			"sid": 968926463972589
+		},
+		{
+			"behaviorId": "Fade",
+			"name": "Fade",
+			"sid": 609425416753353
+		}
+	],
+	"effectTypes": [],
+	"image": {
+		"width": 130,
+		"height": 130,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"fileType": "image/png",
+		"imageSpriteId": 8896742,
+		"useCollisionPoly": true,
+		"tag": ""
+	},
+	"tile-collision-polys": {}
+}

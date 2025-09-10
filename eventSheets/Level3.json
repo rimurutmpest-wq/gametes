@@ -1,0 +1,702 @@
+{
+	"name": "Level3",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "key-is-down",
+					"objectClass": "Keyboard",
+					"sid": 966433664759198,
+					"parameters": {
+						"key": 68
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "simulate-control",
+					"objectClass": "Liora",
+					"sid": 273691815265657,
+					"behaviorType": "Platform",
+					"parameters": {
+						"control": "right"
+					}
+				},
+				{
+					"id": "simulate-control",
+					"objectClass": "Liora2",
+					"sid": 590234887910115,
+					"behaviorType": "Platform",
+					"parameters": {
+						"control": "right"
+					}
+				},
+				{
+					"id": "set-mirrored",
+					"objectClass": "Liora",
+					"sid": 281577155716770,
+					"parameters": {
+						"state": "not-mirrored"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "Liora",
+					"sid": 147162272151802,
+					"parameters": {
+						"animation": "\"Run\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "Liora2",
+					"sid": 438412236983210,
+					"parameters": {
+						"animation": "\"Run\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 274221744279469
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "key-is-down",
+					"objectClass": "Keyboard",
+					"sid": 544501648544686,
+					"parameters": {
+						"key": 65
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "simulate-control",
+					"objectClass": "Liora",
+					"sid": 448278815816208,
+					"behaviorType": "Platform",
+					"parameters": {
+						"control": "left"
+					}
+				},
+				{
+					"id": "simulate-control",
+					"objectClass": "Liora2",
+					"sid": 543645585856102,
+					"behaviorType": "Platform",
+					"parameters": {
+						"control": "left"
+					}
+				},
+				{
+					"id": "set-mirrored",
+					"objectClass": "Liora",
+					"sid": 131168499112926,
+					"parameters": {
+						"state": "mirrored"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "Liora",
+					"sid": 519176488835956,
+					"parameters": {
+						"animation": "\"Run\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "Liora2",
+					"sid": 408130398453127,
+					"parameters": {
+						"animation": "\"Run\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 160795491961713
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "key-is-down",
+					"objectClass": "Keyboard",
+					"sid": 209386995634983,
+					"parameters": {
+						"key": 87
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "simulate-control",
+					"objectClass": "Liora",
+					"sid": 279370946995017,
+					"behaviorType": "Platform",
+					"parameters": {
+						"control": "jump"
+					}
+				},
+				{
+					"id": "simulate-control",
+					"objectClass": "Liora2",
+					"sid": 684798681372455,
+					"behaviorType": "Platform",
+					"parameters": {
+						"control": "jump"
+					}
+				}
+			],
+			"sid": 820916497181407
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-any-key-released",
+					"objectClass": "Keyboard",
+					"sid": 216656367481370
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Liora",
+					"sid": 123534414647249,
+					"parameters": {
+						"animation": "\"Idle\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "Liora",
+					"sid": 281923367217927,
+					"parameters": {
+						"animation": "\"Idle2\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 542452754015387
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Liora",
+					"sid": 100514898129041,
+					"parameters": {
+						"object": "Box"
+					}
+				},
+				{
+					"id": "key-is-down",
+					"objectClass": "Keyboard",
+					"sid": 548240027649900,
+					"parameters": {
+						"key": 68
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "apply-force",
+					"objectClass": "Box",
+					"sid": 488864461196368,
+					"behaviorType": "Physics",
+					"parameters": {
+						"force-x": "300",
+						"force-y": "0",
+						"image-point": "0"
+					}
+				}
+			],
+			"sid": 531983010420388
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Liora",
+					"sid": 232695684246482,
+					"parameters": {
+						"object": "Box"
+					}
+				},
+				{
+					"id": "key-is-down",
+					"objectClass": "Keyboard",
+					"sid": 197122262919022,
+					"parameters": {
+						"key": 65
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "apply-force",
+					"objectClass": "Box",
+					"sid": 770008073527631,
+					"behaviorType": "Physics",
+					"parameters": {
+						"force-x": "-300",
+						"force-y": "0",
+						"image-point": "0"
+					}
+				}
+			],
+			"sid": 921828378323690
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Liora",
+					"sid": 901880253682408,
+					"parameters": {
+						"object": "JendelaTeleIn"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "Liora",
+					"sid": 427572725714762,
+					"parameters": {
+						"x": "1507",
+						"y": "66"
+					}
+				}
+			],
+			"sid": 486856609239868
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "PButton2",
+					"sid": 990638624757756,
+					"parameters": {
+						"object": "Box"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "Barrier3",
+					"sid": 163944475963302
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "PButton2",
+					"sid": 878120667289332,
+					"parameters": {
+						"animation": "\"Pushed\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 101745692752367,
+					"parameters": {
+						"seconds": "0.4",
+						"use-timescale": true
+					}
+				},
+				{
+					"id": "destroy",
+					"objectClass": "PButton2",
+					"sid": 708062489565007
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "SButton2",
+					"sid": 105455453580820,
+					"parameters": {
+						"visibility": "visible"
+					}
+				}
+			],
+			"sid": 968442934100535
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 226404353175455,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Next3"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 443801058361716,
+					"parameters": {
+						"layout": "PilihLevel"
+					}
+				}
+			],
+			"sid": 893587109888648,
+			"isOrBlock": true
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 397127074794063,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Iya1"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 233730756185366,
+					"parameters": {
+						"variable": "Hope",
+						"value": "1"
+					}
+				},
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 266716468220562,
+					"parameters": {
+						"variable": "LevelH3",
+						"value": "1"
+					}
+				},
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 274215299647772,
+					"parameters": {
+						"variable": "Level3Complete",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 827358084349600,
+					"parameters": {
+						"variable": "DialogState",
+						"value": "0"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 666161682743685,
+					"parameters": {
+						"seconds": "0.4",
+						"use-timescale": true
+					}
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Iya1",
+					"sid": 652900345224837
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Tidak",
+					"sid": 472828359754976
+				},
+				{
+					"id": "destroy",
+					"objectClass": "DialogOri3",
+					"sid": 516795998789692
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "Liora",
+					"sid": 681129928535805,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "Liora",
+					"sid": 243327216866085,
+					"parameters": {
+						"animation": "\"idle2\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "set-position",
+					"objectClass": "Liora2",
+					"sid": 875404740904709,
+					"parameters": {
+						"x": "Liora.ImagePointX(1)",
+						"y": "Liora.ImagePointY(1)"
+					}
+				},
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 975007433127727,
+					"parameters": {
+						"variable": "Level3Complete",
+						"value": "1"
+					}
+				}
+			],
+			"sid": 520366719203589
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 340410840389161,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Tidak"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 917350113424509,
+					"parameters": {
+						"variable": "Level3Complete",
+						"value": "1"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 450469554654559,
+					"parameters": {
+						"seconds": "0.4",
+						"use-timescale": true
+					}
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Iya1",
+					"sid": 697721546768329
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Tidak",
+					"sid": 479758772132037
+				},
+				{
+					"id": "destroy",
+					"objectClass": "DialogOri3",
+					"sid": 785174433927345
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "Liora",
+					"sid": 105238832938614,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "Liora",
+					"sid": 671023975375692,
+					"parameters": {
+						"animation": "\"idle2\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "set-position",
+					"objectClass": "Liora2",
+					"sid": 403882205164738,
+					"parameters": {
+						"x": "Liora.ImagePointX(1)",
+						"y": "Liora.ImagePointY(1)"
+					}
+				},
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 670370638498694,
+					"parameters": {
+						"variable": "Level3Complete",
+						"value": "1"
+					}
+				}
+			],
+			"sid": 519600398123055
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 562746247854826
+				},
+				{
+					"id": "is-tag-playing",
+					"objectClass": "Audio",
+					"sid": 265824691386222,
+					"parameters": {
+						"tag": "\"bgm\""
+					},
+					"isInverted": true
+				}
+			],
+			"actions": [
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 345338445654047,
+					"parameters": {
+						"audio-file": "ForgottenFriend_KLICKAUD",
+						"loop": "looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"bgm\""
+					}
+				}
+			],
+			"sid": 241740229390820
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 252580924028029,
+					"parameters": {
+						"variable": "Hope",
+						"comparison": 5,
+						"value": "1"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-visible",
+					"objectClass": "TiledBackground3",
+					"sid": 778609387924620,
+					"parameters": {
+						"visibility": "visible"
+					}
+				}
+			],
+			"sid": 695462430777239
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 617515649168584,
+					"parameters": {
+						"variable": "Hope",
+						"comparison": 5,
+						"value": "2"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-visible",
+					"objectClass": "TilemapCLevel3",
+					"sid": 484007602783937,
+					"parameters": {
+						"visibility": "visible"
+					}
+				}
+			],
+			"sid": 653613683758636
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "PButton2",
+					"sid": 678960439075019,
+					"parameters": {
+						"object": "Box"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "Barrier",
+					"sid": 684558470147142
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "PButton2",
+					"sid": 973288641327567,
+					"parameters": {
+						"animation": "\"Pushed\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 276114068868356,
+					"parameters": {
+						"seconds": "1",
+						"use-timescale": true
+					}
+				},
+				{
+					"id": "destroy",
+					"objectClass": "PButton2",
+					"sid": 892171073945931
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "SButton2",
+					"sid": 793752280491445,
+					"parameters": {
+						"visibility": "visible"
+					}
+				}
+			],
+			"sid": 381918151985503
+		}
+	],
+	"sid": 314506308647878
+}

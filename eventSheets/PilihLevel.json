@@ -1,0 +1,1017 @@
+{
+	"name": "PilihLevel",
+	"events": [
+		{
+			"eventType": "variable",
+			"name": "LevelH1",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 764716503671589
+		},
+		{
+			"eventType": "variable",
+			"name": "LevelH2",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 108801353779818
+		},
+		{
+			"eventType": "variable",
+			"name": "LevelH3",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 499307423054356
+		},
+		{
+			"eventType": "variable",
+			"name": "LevelUnlocked",
+			"type": "number",
+			"initialValue": "1",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 413182048968146
+		},
+		{
+			"eventType": "variable",
+			"name": "Level1Complete",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 105483960163503
+		},
+		{
+			"eventType": "variable",
+			"name": "Level2Complete",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 370465267046120
+		},
+		{
+			"eventType": "variable",
+			"name": "Level3Complete",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 608308349073535
+		},
+		{
+			"eventType": "variable",
+			"name": "Hope",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 898459913874700
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 500749926701863,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Credits"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 783095847317305,
+					"parameters": {
+						"layout": "Credits"
+					}
+				}
+			],
+			"sid": 437641928874870
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 129118240804434,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 405032812895647,
+					"parameters": {
+						"layout": "PilihLevel"
+					}
+				}
+			],
+			"sid": 683605146647152
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 670021706237981,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Back"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 300634649993431,
+					"parameters": {
+						"layout": "Menu"
+					}
+				}
+			],
+			"sid": 408467363381338
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 379851775625496,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Level1"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 437823333551861,
+					"parameters": {
+						"layout": "Level1"
+					}
+				}
+			],
+			"sid": 389898831644341
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 555275188142820,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Level2"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 473872565667250,
+					"parameters": {
+						"layout": "Level2"
+					}
+				}
+			],
+			"sid": 598987553466985
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 586226537584649,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Level3"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout-by-name",
+					"objectClass": "System",
+					"sid": 309279915750318,
+					"parameters": {
+						"layout": "\"Level3\""
+					}
+				}
+			],
+			"sid": 420406373625745
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 313326160935882
+				},
+				{
+					"id": "is-tag-playing",
+					"objectClass": "Audio",
+					"sid": 287966382296967,
+					"parameters": {
+						"tag": "\"bgm\""
+					},
+					"isInverted": true
+				}
+			],
+			"actions": [
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 267601385973275,
+					"parameters": {
+						"audio-file": "ForgottenFriend_KLICKAUD",
+						"loop": "looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"bgm\""
+					}
+				}
+			],
+			"sid": 933832719292058
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 894594909053171,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "EndingAktualisasi"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 943624918121137,
+					"parameters": {
+						"layout": "Ending4(Aktualisasi)"
+					}
+				}
+			],
+			"sid": 544531256725854
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 634439200846351,
+					"parameters": {
+						"variable": "Level3Complete",
+						"comparison": 0,
+						"value": "1"
+					}
+				}
+			],
+			"actions": [],
+			"sid": 546121702772160,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 671994530613803,
+							"parameters": {
+								"variable": "Hope",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "create-object",
+							"objectClass": "System",
+							"sid": 535467721349975,
+							"parameters": {
+								"object-to-create": "EndingHampa",
+								"layer": "1",
+								"x": "481",
+								"y": "453",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "set-size",
+							"objectClass": "EndingHampa",
+							"sid": 567690109438516,
+							"parameters": {
+								"width": "83.379002",
+								"height": "83.379002"
+							}
+						}
+					],
+					"sid": 884574145276060
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "else",
+							"objectClass": "System",
+							"sid": 775818636614133
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 143633306435775,
+							"parameters": {
+								"variable": "Hope",
+								"comparison": 0,
+								"value": "1"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "create-object",
+							"objectClass": "System",
+							"sid": 642333903203719,
+							"parameters": {
+								"object-to-create": "EndingWarna",
+								"layer": "1",
+								"x": "481",
+								"y": "453",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "set-size",
+							"objectClass": "EndingWarna",
+							"sid": 604919899674320,
+							"parameters": {
+								"width": "83.379002",
+								"height": "83.379002"
+							}
+						}
+					],
+					"sid": 869515618778073
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "else",
+							"objectClass": "System",
+							"sid": 750849630223263
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 711777986925410,
+							"parameters": {
+								"variable": "Hope",
+								"comparison": 0,
+								"value": "2"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "create-object",
+							"objectClass": "System",
+							"sid": 839916634999112,
+							"parameters": {
+								"object-to-create": "EndingHarapan",
+								"layer": "1",
+								"x": "481",
+								"y": "453",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "set-size",
+							"objectClass": "EndingHarapan",
+							"sid": 102967355963750,
+							"parameters": {
+								"width": "83.379002",
+								"height": "83.379002"
+							}
+						}
+					],
+					"sid": 530344084309709
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "else",
+							"objectClass": "System",
+							"sid": 914831632350935
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 615942330666389,
+							"parameters": {
+								"variable": "Hope",
+								"comparison": 0,
+								"value": "3"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "create-object",
+							"objectClass": "System",
+							"sid": 270225883392918,
+							"parameters": {
+								"object-to-create": "EndingAktualisasi",
+								"layer": "1",
+								"x": "481",
+								"y": "453",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "set-size",
+							"objectClass": "EndingAktualisasi",
+							"sid": 625612287856366,
+							"parameters": {
+								"width": "83.379002",
+								"height": "83.379002"
+							}
+						}
+					],
+					"sid": 459414650700408
+				}
+			]
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 169241727563100,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "EndingWarna"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 186854828173113,
+					"parameters": {
+						"layout": "Ending2(Warna)"
+					}
+				}
+			],
+			"sid": 779173803510501
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 805243990443361,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "EndingHarapan"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 172474314582087,
+					"parameters": {
+						"layout": "Ending3(Harapan)"
+					}
+				}
+			],
+			"sid": 153873156209517
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 617326876413776,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "EndingHampa"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 542270355636999,
+					"parameters": {
+						"layout": "Ending1(Hampa)"
+					}
+				}
+			],
+			"sid": 454557027113613
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 143796450096658
+				}
+			],
+			"actions": [
+				{
+					"id": "set-text",
+					"objectClass": "Debugtext",
+					"sid": 804278839149400,
+					"parameters": {
+						"text": " \"| Hope=\" &Hope & LevelH1 & LevelH2 & LevelH3 & Level1Complete & Level2Complete & Level3Complete"
+					}
+				}
+			],
+			"sid": 450708746294188
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 606979257604612
+				}
+			],
+			"actions": [
+				{
+					"id": "set-text",
+					"objectClass": "levelcomplete",
+					"sid": 428924233869884,
+					"parameters": {
+						"text": "Level1Complete & Level2Complete & Level3Complete"
+					}
+				}
+			],
+			"sid": 130757823547697
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 678703879272432
+				}
+			],
+			"actions": [],
+			"sid": 585427827013134,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 160864382473936,
+							"parameters": {
+								"variable": "LevelH1",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "create-object",
+							"objectClass": "System",
+							"sid": 247334616911060,
+							"parameters": {
+								"object-to-create": "Level1",
+								"layer": "2",
+								"x": "185",
+								"y": "288",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "create-object",
+							"objectClass": "System",
+							"sid": 968756970177221,
+							"parameters": {
+								"object-to-create": "Level2Locked",
+								"layer": "2",
+								"x": "476",
+								"y": "288",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "create-object",
+							"objectClass": "System",
+							"sid": 847189960493765,
+							"parameters": {
+								"object-to-create": "Level3Locked",
+								"layer": "2",
+								"x": "770",
+								"y": "288",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "set-size",
+							"objectClass": "Level1",
+							"sid": 181337942628033,
+							"parameters": {
+								"width": "173.814843 ",
+								"height": "164.316765"
+							}
+						},
+						{
+							"id": "set-size",
+							"objectClass": "Level2Locked",
+							"sid": 232014521261839,
+							"parameters": {
+								"width": "173.814843 ",
+								"height": "164.316765"
+							}
+						},
+						{
+							"id": "set-size",
+							"objectClass": "Level3Locked",
+							"sid": 517969763955310,
+							"parameters": {
+								"width": "173.814843 ",
+								"height": "164.316765"
+							}
+						}
+					],
+					"sid": 790842407693176
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 748851594723986,
+							"parameters": {
+								"variable": "LevelH1",
+								"comparison": 0,
+								"value": "1"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "create-object",
+							"objectClass": "System",
+							"sid": 930408489465271,
+							"parameters": {
+								"object-to-create": "Level1Hope",
+								"layer": "4",
+								"x": "185",
+								"y": "288",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "set-size",
+							"objectClass": "Level1Hope",
+							"sid": 306494440125576,
+							"parameters": {
+								"width": "173.814843 ",
+								"height": "164.316765"
+							}
+						},
+						{
+							"id": "destroy",
+							"objectClass": "Level1",
+							"sid": 276041225255655
+						}
+					],
+					"sid": 262375618872274
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 252509787217547,
+							"parameters": {
+								"variable": "Level1Complete",
+								"comparison": 0,
+								"value": "1"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "create-object",
+							"objectClass": "System",
+							"sid": 703671189938729,
+							"parameters": {
+								"object-to-create": "Level1",
+								"layer": "2",
+								"x": "185",
+								"y": "288",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "create-object",
+							"objectClass": "System",
+							"sid": 111127883460845,
+							"parameters": {
+								"object-to-create": "Level2",
+								"layer": "3",
+								"x": "476",
+								"y": "288",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "set-size",
+							"objectClass": "Level2",
+							"sid": 717286102206370,
+							"parameters": {
+								"width": "173.814843 ",
+								"height": "164.316765"
+							}
+						},
+						{
+							"id": "create-object",
+							"objectClass": "System",
+							"sid": 672637086911873,
+							"parameters": {
+								"object-to-create": "Level3Locked",
+								"layer": "2",
+								"x": "770",
+								"y": "288",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "set-size",
+							"objectClass": "Level3Locked",
+							"sid": 274021739941311,
+							"parameters": {
+								"width": "173.814843 ",
+								"height": "164.316765"
+							}
+						},
+						{
+							"id": "destroy",
+							"objectClass": "Level2Locked",
+							"sid": 648624912887074
+						}
+					],
+					"sid": 639775580593084
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 547969434226132,
+							"parameters": {
+								"variable": "LevelH2",
+								"comparison": 0,
+								"value": "1"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "create-object",
+							"objectClass": "System",
+							"sid": 481350928945741,
+							"parameters": {
+								"object-to-create": "Level2Hope",
+								"layer": "4",
+								"x": "476",
+								"y": "288",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "set-size",
+							"objectClass": "Level2Hope",
+							"sid": 626162756201083,
+							"parameters": {
+								"width": "173.814843 ",
+								"height": "164.316765"
+							}
+						}
+					],
+					"sid": 412966622515450
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 827827306855187,
+							"parameters": {
+								"variable": "Level2Complete",
+								"comparison": 0,
+								"value": "1"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "create-object",
+							"objectClass": "System",
+							"sid": 872742804807887,
+							"parameters": {
+								"object-to-create": "Level3",
+								"layer": "4",
+								"x": "770",
+								"y": "288",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "set-size",
+							"objectClass": "Level3",
+							"sid": 180914724640754,
+							"parameters": {
+								"width": "173.814843 ",
+								"height": "164.316765"
+							}
+						},
+						{
+							"id": "destroy",
+							"objectClass": "Level3Locked",
+							"sid": 899409301845384
+						}
+					],
+					"sid": 705014204927184
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 446396670656548,
+							"parameters": {
+								"variable": "LevelH3",
+								"comparison": 0,
+								"value": "1"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "create-object",
+							"objectClass": "System",
+							"sid": 446435910422336,
+							"parameters": {
+								"object-to-create": "Level3Hope",
+								"layer": "4",
+								"x": "770",
+								"y": "288",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "set-size",
+							"objectClass": "Level3Hope",
+							"sid": 225614987276078,
+							"parameters": {
+								"width": "173.814843 ",
+								"height": "164.316765"
+							}
+						}
+					],
+					"sid": 881589766186893
+				}
+			]
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-end-of-layout",
+					"objectClass": "System",
+					"sid": 443887717651571
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "Level1",
+					"sid": 373559195323793
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Level1Hope",
+					"sid": 138439224153553
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Level2Locked",
+					"sid": 947808010330776
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Level2",
+					"sid": 312523833400968
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Level2Hope",
+					"sid": 235718962003732
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Level3Locked",
+					"sid": 916361460964388
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Level3",
+					"sid": 985201167898795
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Level3Hope",
+					"sid": 525945267051729
+				}
+			],
+			"sid": 989516093292035
+		}
+	],
+	"sid": 316616514708515
+}

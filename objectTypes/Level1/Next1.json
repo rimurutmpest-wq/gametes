@@ -1,0 +1,52 @@
+{
+	"name": "Next1",
+	"plugin-id": "Sprite",
+	"sid": 681264864752408,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 106,
+						"height": 147,
+						"originX": 0.49056603773584906,
+						"originY": 0.4965986394557823,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 4549681,
+						"collisionPoly": {
+							"points": [
+								0.9811320754716981,
+								0.02040816326530612,
+								0.9716981132075472,
+								0.9863945578231292,
+								0.02830188679245283,
+								0.9931972789115646,
+								0.018867924528301886,
+								0.02040816326530612
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 772830009740908,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

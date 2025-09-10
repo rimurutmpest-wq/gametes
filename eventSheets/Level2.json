@@ -1,0 +1,628 @@
+{
+	"name": "Level2",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "key-is-down",
+					"objectClass": "Keyboard",
+					"sid": 644097741386375,
+					"parameters": {
+						"key": 68
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "simulate-control",
+					"objectClass": "Liora",
+					"sid": 618325425350210,
+					"behaviorType": "Platform",
+					"parameters": {
+						"control": "right"
+					}
+				},
+				{
+					"id": "set-mirrored",
+					"objectClass": "Liora",
+					"sid": 966058315143798,
+					"parameters": {
+						"state": "not-mirrored"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "Liora",
+					"sid": 368786029733801,
+					"parameters": {
+						"animation": "\"Run\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 229225627419037
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "key-is-down",
+					"objectClass": "Keyboard",
+					"sid": 505630127816616,
+					"parameters": {
+						"key": 65
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "simulate-control",
+					"objectClass": "Liora",
+					"sid": 538363903046105,
+					"behaviorType": "Platform",
+					"parameters": {
+						"control": "left"
+					}
+				},
+				{
+					"id": "set-mirrored",
+					"objectClass": "Liora",
+					"sid": 504239598213684,
+					"parameters": {
+						"state": "mirrored"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "Liora",
+					"sid": 893868191735203,
+					"parameters": {
+						"animation": "\"Run\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 112766772353101
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "key-is-down",
+					"objectClass": "Keyboard",
+					"sid": 690914615191942,
+					"parameters": {
+						"key": 87
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "simulate-control",
+					"objectClass": "Liora",
+					"sid": 893791098891611,
+					"behaviorType": "Platform",
+					"parameters": {
+						"control": "jump"
+					}
+				}
+			],
+			"sid": 813976774010174
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-any-key-released",
+					"objectClass": "Keyboard",
+					"sid": 944765287970353
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Liora",
+					"sid": 796225648799041,
+					"parameters": {
+						"animation": "\"Idle\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 376163862191624
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 112192813509528
+				}
+			],
+			"actions": [
+				{
+					"id": "set-opacity",
+					"objectClass": "TiledBackground",
+					"sid": 208164075537746,
+					"parameters": {
+						"opacity": "0"
+					}
+				}
+			],
+			"sid": 867409412965624
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 549321012153125,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Tidakada"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 606912159071296,
+					"parameters": {
+						"variable": "Hope",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 840064732679864,
+					"parameters": {
+						"variable": "DialogState",
+						"value": "0"
+					}
+				}
+			],
+			"sid": 355714172579755
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "Liora",
+					"sid": 495827920358622,
+					"parameters": {
+						"object": "Next1"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-visible",
+					"objectClass": "ClickTo",
+					"sid": 967728104229704,
+					"parameters": {
+						"visibility": "visible"
+					}
+				}
+			],
+			"sid": 136834170158211
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 572771178505763,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Next1"
+					}
+				},
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 980979710889282,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Next2"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 383033778455177,
+					"parameters": {
+						"layout": "PilihLevel"
+					}
+				}
+			],
+			"sid": 798524520322106,
+			"isOrBlock": true
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 179440532860175,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Start2"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "Liora",
+					"sid": 426927581926751,
+					"parameters": {
+						"x": "1150",
+						"y": " 213"
+					}
+				}
+			],
+			"sid": 577261095250553
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 223943460418179,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Jendela2"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "Liora",
+					"sid": 477983828987852,
+					"parameters": {
+						"x": "1650",
+						"y": " 213"
+					}
+				}
+			],
+			"sid": 175875667412951
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 118734414459449,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Jendela3"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "Liora",
+					"sid": 467037414152015,
+					"parameters": {
+						"x": "2150",
+						"y": " 213"
+					}
+				}
+			],
+			"sid": 539952979058036
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 883593423754731,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Jendela4"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "Liora",
+					"sid": 406669091868823,
+					"parameters": {
+						"x": "2550",
+						"y": " 213"
+					}
+				}
+			],
+			"sid": 698610569954083
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 980671570961521,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "JendelaRetak2"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "Liora",
+					"sid": 871111234767122,
+					"parameters": {
+						"x": "1150",
+						"y": " 213"
+					}
+				}
+			],
+			"sid": 852892651880702
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 635860392839136,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "JendelaRetak3"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "Liora",
+					"sid": 179874371264581,
+					"parameters": {
+						"x": "1150",
+						"y": " 213"
+					}
+				}
+			],
+			"sid": 206349849104251
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 693448470483414,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "JendelaRetak4"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "Liora",
+					"sid": 603083506312560,
+					"parameters": {
+						"x": "1150",
+						"y": " 213"
+					}
+				}
+			],
+			"sid": 433822423467814
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 703690907439746,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Iya"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 817195016448009,
+					"parameters": {
+						"variable": "Hope",
+						"value": "1"
+					}
+				},
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 158571227905122,
+					"parameters": {
+						"variable": "LevelH2",
+						"value": "1"
+					}
+				},
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 693876030598719,
+					"parameters": {
+						"variable": "Level2Complete",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-opacity",
+					"objectClass": "TilemapCLevel2",
+					"sid": 664775278875213,
+					"parameters": {
+						"opacity": "0"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "TilemapCLevel2",
+					"sid": 956250487830242,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "start-fade",
+					"objectClass": "TilemapCLevel2",
+					"sid": 999315184785249,
+					"behaviorType": "Fade"
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Apaarti",
+					"sid": 930992884475985
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Iya",
+					"sid": 528978770492653
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Mungkin",
+					"sid": 917191686398907
+				}
+			],
+			"sid": 919318229580622
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 141355587603417,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Mungkin"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 168780582323942,
+					"parameters": {
+						"variable": "Level2Complete",
+						"value": "1"
+					}
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Apaarti",
+					"sid": 140739291947797
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Iya",
+					"sid": 595658099606671
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Mungkin",
+					"sid": 292926489509131
+				}
+			],
+			"sid": 533841008880160
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 762425613337575
+				},
+				{
+					"id": "is-tag-playing",
+					"objectClass": "Audio",
+					"sid": 571424765850633,
+					"parameters": {
+						"tag": "\"bgm\""
+					},
+					"isInverted": true
+				}
+			],
+			"actions": [
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 267169795518720,
+					"parameters": {
+						"audio-file": "ForgottenFriend_KLICKAUD",
+						"loop": "looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"bgm\""
+					}
+				}
+			],
+			"sid": 265781016663392
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 722153738195757,
+					"parameters": {
+						"variable": "Hope",
+						"comparison": 0,
+						"value": "1"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-visible",
+					"objectClass": "TiledBackground3",
+					"sid": 671876131149141,
+					"parameters": {
+						"visibility": "visible"
+					}
+				}
+			],
+			"sid": 847185304975798
+		}
+	],
+	"sid": 606272550938448
+}

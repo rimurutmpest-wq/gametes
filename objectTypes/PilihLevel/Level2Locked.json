@@ -1,0 +1,52 @@
+{
+	"name": "Level2Locked",
+	"plugin-id": "Sprite",
+	"sid": 438210077929149,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 183,
+						"height": 176,
+						"originX": 0.5,
+						"originY": 0.5028409090909091,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 1194378,
+						"collisionPoly": {
+							"points": [
+								0.0273224043715847,
+								0.005681818181818187,
+								0.9781420765027322,
+								0.011363636363636359,
+								0.9398907103825137,
+								0.9886363636363636,
+								0.00546448087431694,
+								0.9602272727272727
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 291973928310171,
+				"name": "Locked",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}
