@@ -403,15 +403,6 @@
 					}
 				},
 				{
-					"id": "set-eventvar-value",
-					"objectClass": "System",
-					"sid": 827358084349600,
-					"parameters": {
-						"variable": "DialogState",
-						"value": "0"
-					}
-				},
-				{
 					"id": "wait",
 					"objectClass": "System",
 					"sid": 666161682743685,

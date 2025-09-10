@@ -176,15 +176,6 @@
 						"variable": "Hope",
 						"value": "0"
 					}
-				},
-				{
-					"id": "set-eventvar-value",
-					"objectClass": "System",
-					"sid": 840064732679864,
-					"parameters": {
-						"variable": "DialogState",
-						"value": "0"
-					}
 				}
 			],
 			"sid": 355714172579755

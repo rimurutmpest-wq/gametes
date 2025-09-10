@@ -164,33 +164,12 @@
 					}
 				}
 			],
-			"actions": [
-				{
-					"id": "set-eventvar-value",
-					"objectClass": "System",
-					"sid": 609038306301656,
-					"parameters": {
-						"variable": "DialogState",
-						"value": "1"
-					}
-				}
-			],
+			"actions": [],
 			"sid": 575440992220637
 		},
 		{
 			"eventType": "block",
-			"conditions": [
-				{
-					"id": "compare-eventvar",
-					"objectClass": "System",
-					"sid": 566635934727268,
-					"parameters": {
-						"variable": "DialogState",
-						"comparison": 0,
-						"value": "1"
-					}
-				}
-			],
+			"conditions": [],
 			"actions": [
 				{
 					"id": "set-text",
@@ -319,15 +298,6 @@
 					}
 				},
 				{
-					"id": "set-eventvar-value",
-					"objectClass": "System",
-					"sid": 950936033428763,
-					"parameters": {
-						"variable": "DialogState",
-						"value": "0"
-					}
-				},
-				{
 					"id": "wait",
 					"objectClass": "System",
 					"sid": 950507256981121,
@@ -419,15 +389,6 @@
 					"id": "destroy",
 					"objectClass": "OriDialogue",
 					"sid": 593588312253374
-				},
-				{
-					"id": "set-eventvar-value",
-					"objectClass": "System",
-					"sid": 433318592116299,
-					"parameters": {
-						"variable": "DialogState",
-						"value": "0"
-					}
 				}
 			],
 			"sid": 220326664817953
